@@ -1,6 +1,6 @@
 Welcome to the clowdcrowd wiki! Here you can find information for your topic of interrest.
 
-## Tutorials 
+## 1. Tutorials 
 1. Security Based
    - Modularization
      - FritzBox-VPN, Own Server/Cloud with Firewall (Sec-LVI 2)
@@ -16,7 +16,7 @@ Welcome to the clowdcrowd wiki! Here you can find information for your topic of 
      - VmWare
      - Docker
      - Hyper-V
-2. Eigene Projects
+## 2. Eigene Projects
    - From Magazines
    - Neue(s), nur auf english zu findene  State-of-the ART /Nischen-Tech
    - Stuff, welches bei den BigPlayern (Youtube, FB…) gesperrt, zensiert wird
@@ -25,7 +25,7 @@ Welcome to the clowdcrowd wiki! Here you can find information for your topic of 
    - (Optional) Raspi/ Embedded / Robotik-Basteleien 
 
 
-3. News -Replication (welche die nötigen Sicherheitsmaßnahmen begründen)
+## 3. News -Replication (welche die nötigen Sicherheitsmaßnahmen begründen)
    - Datensicherheit und Kompromittierungen
    - State-based Überwachung
    - Blackhat -Hacking Vorfälle
@@ -45,8 +45,25 @@ Welcome to the clowdcrowd wiki! Here you can find information for your topic of 
      - Schlaue Memes
 
 
-3. Project Financing
-4. Community and Collaboration 
+## 3. Project Financing
+   - Spendenkonto (Org-Domain ….geg. Verein (?) /Frank)
+   - IT-Services über eine 2. Webseite auf welche referenziert (offiziel oder indirekt)
+     - Spezialisierte, routinierte Aufgaben geg. nach Baukastenprinzip..bsp
+     - Mobile-Entbloating – Sec.-Check
+     - Netzwerkeinrichtung / Sicherung 	(IDS/IPS on Raspi/ESXi)
+     - Beratung (State-of the Art…kein Laien-Bullshit  Achten auf Eigenentwicklung…, lieber weniger, dafür Niveau hoch halten) – gibt auch ein professionelleres Bild auf die oben genannten Services
+     - Zb. Infrastrukturprovisionierung mit IaC
+   - Konventionell über Werbeeinnahmen Ref-Links…Bücher/Artikel als Kaufempfehlung (beißt sich mit *.org -Domain etc.)
+   - Fundraising/Patron -Style
+     - Aufwendig  Plan, Ziel und Zweck
+## 4. Community and Collaboration 
+   - Aufbau einer Community….Creator(!) & Consumer
+   - Spezis finden im technischen, redaktionellen und Marketing-Bereich, welche Mitmischen möchten
+     - Hierfür entscheidend wichtig, das Gemeinwohl-Image
+     - Bei entsprechender Größe, mit Verdienstmöglichkeiten
+   - Mehr (politischen) Einfluss durch „Normalbürger“ Organisieren und Bewegen
+     - Verzeichnis über Organisationen
+     - Motivieren zur Einflussnahme…wer nur Zuschaut muss die Scheiße auch irgendwann ertragen…
 
 
 
