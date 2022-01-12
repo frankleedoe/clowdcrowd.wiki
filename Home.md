@@ -10,15 +10,20 @@ Welcome to the clowdcrowd wiki! Here you can find information for your topic of 
      - Veracrypt
      - Yubi-Key      
    - Mobile-Hardening
-     - Entbloaten
-     - Rooten + Alt. Systems (geg. weiterführende links)
+     - Rootlevel
+       - Device Rooting
+       - De-bloating
+       - Custom ROM
+     - Application Level
+       - Privacy and Security Apps
+
    - Virtualisierung / Containerisierung
-     - VmWare
+     - VmWare, VirtualBox
      - Docker
      - Hyper-V
-## 2. Eigene Projects
-   - From Magazines
-   - Neue(s), nur auf english zu findene  State-of-the ART /Nischen-Tech
+## 2. Information Freedom
+   - Magazines
+   - Neue(s), nur auf english zu findene, State-of-the ART /Nischen-Tech
    - Stuff, welches bei den BigPlayern (Youtube, FB…) gesperrt, zensiert wird
    - Viele, die nur auf SocialMedia/Vids spezielisiert sind, verlieren einen großen „Kundenstamm“
    - BSP. SemperVideo… Network-sniffing zum Aufspüren von MIT-Attacks
